@@ -27,3 +27,9 @@ func _on_hide_title_button_pressed() -> void:
 	_show_title_button.visible = true
 	_hide_title_button.visible = false
 	_title_label.visible = false
+
+
+func _on_scene_change_button_pressed() -> void:
+	(func() -> void:
+		get_tree().change_scene_to_file(scene_file_path)
+	).call_deferred()

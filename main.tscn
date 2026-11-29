@@ -134,6 +134,10 @@ visible = false
 layout_mode = 2
 text = "Hide Title"
 
+[node name="SceneChangeButton" type="Button" parent="Control/MarginContainer/VBoxContainer/HBoxContainer" unique_id=1123609405]
+layout_mode = 2
+text = "Test Scene Change"
+
 [node name="HBoxContainer2" type="HBoxContainer" parent="Control/MarginContainer/VBoxContainer" unique_id=28319719]
 layout_mode = 2
 size_flags_vertical = 3
@@ -192,3 +196,4 @@ metadata/_custom_type_script = "uid://c67g4lutw7vcw"
 [connection signal="pressed" from="Control/MarginContainer/VBoxContainer/HBoxContainer/ShowTextEditButton" to="." method="_on_show_text_edit_button_pressed"]
 [connection signal="pressed" from="Control/MarginContainer/VBoxContainer/HBoxContainer/ShowTitleButton" to="." method="_on_show_title_button_pressed"]
 [connection signal="pressed" from="Control/MarginContainer/VBoxContainer/HBoxContainer/HideTitleButton" to="." method="_on_hide_title_button_pressed"]
+[connection signal="pressed" from="Control/MarginContainer/VBoxContainer/HBoxContainer/SceneChangeButton" to="." method="_on_scene_change_button_pressed"]
