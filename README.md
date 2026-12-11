@@ -11,7 +11,7 @@ games.
   third-party components by toggling a single exported variable.
 
 ## Prerequisites
-- [Godot 4.7](https://godotengine.org/download/4.x)
+- [Godot 4.8](https://godotengine.org/download/4.x)
 
 ## Installation
 - Download the archive `sv-about-menu-addon-vX.X.X.zip` from the
